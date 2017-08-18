@@ -1,7 +1,7 @@
 dot files workaround
 1. Install pydotplus
 
-`pip install pidotplus`
+`pip install pydotplus`
 
 2. In nipype/pipeline/utils.py replace line 905:
 
